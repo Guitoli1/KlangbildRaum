@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(KlangbildRaum VERSION 1.0.0)
+project(KlangbildRaum VERSION 1.1.0)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -31,6 +31,7 @@ juce_add_plugin(KlangbildRaum
     PLUGIN_CODE Kbrm
     FORMATS ${KB_FORMATS}
     PRODUCT_NAME "Klangbild Raum"
+    PLUGIN_NAME "KB Raum"
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
